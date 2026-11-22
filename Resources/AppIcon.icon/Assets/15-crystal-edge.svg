@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Lens · cut edge</title>
+  <defs>
+    <linearGradient id="g" x1="145" y1="357" x2="866" y2="662" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.19" stop-color="#DDF3FF" stop-opacity="0.55"/>
+      <stop offset="0.37" stop-color="#C1E5F5" stop-opacity="0.12"/>
+      <stop offset="0.54" stop-color="#7899AF" stop-opacity="0.1"/>
+      <stop offset="0.76" stop-color="#E0F8FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B4D3E7" stop-opacity="0.42"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M94 525 C89 418 162 326 268 316 C282 314 300 314 317 314 H703 C812 314 889 364 922 463 C885 366 807 318 708 318 H300 C185 318 102 404 94 525 Z"/>
+</svg>

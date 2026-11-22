@@ -1,0 +1,359 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.97255,0.98039,0.98824,1.00000",
+          "srgb:0.74902,0.80784,0.83922,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.25490,0.29020,0.32549,1.00000",
+          "srgb:0.07059,0.10980,0.14510,1.00000"
+        ]
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "blur-material" : 0,
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name" : "15-crystal-edge.svg",
+          "name" : "Lens · cut edge"
+        },
+        {
+          "glass" : false,
+          "image-name" : "13-lens-reflection.svg",
+          "name" : "Curved reflection"
+        }
+      ],
+      "name" : "Crystal lens",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.12
+      }
+    },
+    {
+      "blur-material" : 0.025,
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.34510,0.77647,1.00000,1.00000",
+                  "srgb:0.03137,0.47059,0.95294,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.45882,0.84706,1.00000,1.00000",
+                  "srgb:0.09804,0.54902,0.97255,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "08-signal-blue-l.svg",
+          "name" : "Blue L"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.47451,1.00000,0.95686,1.00000",
+                  "srgb:0.02745,0.71765,0.79608,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.54510,1.00000,0.95686,1.00000",
+                  "srgb:0.07843,0.79216,0.84706,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "09-signal-cyan-l.svg",
+          "name" : "Cyan L"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.63137,1.00000,0.82353,1.00000",
+                  "srgb:0.14118,0.85098,0.50588,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.73725,1.00000,0.82353,1.00000",
+                  "srgb:0.23137,0.89804,0.56078,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "10-signal-green.svg",
+          "name" : "Green"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.47451,1.00000,0.95686,1.00000",
+                  "srgb:0.02745,0.71765,0.79608,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.54510,1.00000,0.95686,1.00000",
+                  "srgb:0.07843,0.79216,0.84706,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "11-signal-cyan-r.svg",
+          "name" : "Cyan R"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.34510,0.77647,1.00000,1.00000",
+                  "srgb:0.03137,0.47059,0.95294,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.45882,0.84706,1.00000,1.00000",
+                  "srgb:0.09804,0.54902,0.97255,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "12-signal-blue-r.svg",
+          "name" : "Blue R"
+        }
+      ],
+      "name" : "Signal",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.16
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.08
+      }
+    },
+    {
+      "blur-material" : 0,
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.13725,0.19608,0.24706,1.00000",
+                  "srgb:0.01961,0.03922,0.06275,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.09020,0.13725,0.18039,1.00000",
+                  "srgb:0.00784,0.02353,0.04314,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "07-display.svg",
+          "name" : "Smoked display"
+        },
+        {
+          "glass" : false,
+          "image-name" : "06-seal.svg",
+          "name" : "Inner bevel"
+        },
+        {
+          "blend-mode" : "normal",
+          "glass-specializations" : [
+            {
+              "value" : true
+            },
+            {
+              "appearance" : "light",
+              "value" : false
+            }
+          ],
+          "image-name" : "05-dark-rim.svg",
+          "name" : "Smoked silver",
+          "opacity-specializations" : [
+            {
+              "value" : 0
+            },
+            {
+              "appearance" : "dark",
+              "value" : 1
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 1
+            }
+          ]
+        },
+        {
+          "glass" : false,
+          "image-name" : "04-silver-rim.svg",
+          "name" : "Polished silver",
+          "opacity-specializations" : [
+            {
+              "value" : 1
+            },
+            {
+              "appearance" : "dark",
+              "value" : 0
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 0
+            }
+          ]
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.43922,0.48627,0.54118,1.00000",
+                  "srgb:0.94902,0.96078,0.96863,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.03137,0.03922,0.07059,1.00000",
+                  "srgb:0.46667,0.51373,0.55294,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "03-socket.svg",
+          "name" : "Bezel seat"
+        },
+        {
+          "glass" : false,
+          "image-name" : "00-capsule-shadow.svg",
+          "name" : "Capsule · cast shadow",
+          "opacity-specializations" : [
+            {
+              "value" : 0.92
+            },
+            {
+              "appearance" : "dark",
+              "value" : 1
+            }
+          ]
+        }
+      ],
+      "name" : "Bezel and display",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.1
+      },
+      "specular" : false,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0
+      }
+    },
+    {
+      "blur-material" : 0.13,
+      "layers" : [
+        {
+          "glass" : false,
+          "image-name" : "01-edge-light.svg",
+          "name" : "Chassis · refracted edge"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.93725,0.95294,0.96863,1.00000",
+                  "srgb:0.64314,0.70980,0.77647,1.00000"
+                ]
+              }
+            },
+            {
+              "appearance" : "dark",
+              "value" : {
+                "linear-gradient" : [
+                  "srgb:0.25490,0.31765,0.37255,1.00000",
+                  "srgb:0.06275,0.09804,0.13333,1.00000"
+                ]
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "02-chassis.svg",
+          "name" : "Silver crystal"
+        }
+      ],
+      "name" : "Silver glass chassis",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.29
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "macOS"
+    ]
+  }
+}

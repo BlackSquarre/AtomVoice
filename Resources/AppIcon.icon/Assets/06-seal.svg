@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Inner bevel</title>
+  <defs>
+    <linearGradient id="g" x1="512" x2="512" y1="310" y2="719" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#676E78"/>
+      <stop offset=".14" stop-color="#29323B"/>
+      <stop offset=".47" stop-color="#080B11"/>
+      <stop offset=".82" stop-color="#17191C"/>
+      <stop offset="1" stop-color="#191B1E"/>
+    </linearGradient>
+  </defs>
+  <rect x="88" y="309" width="848" height="408" rx="204" fill="url(#g)"/>
+</svg>

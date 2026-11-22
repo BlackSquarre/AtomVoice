@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Curved reflection</title>
+  <defs>
+    <linearGradient id="g" x1="360" y1="308" x2="458" y2="535" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DAF3FD" stop-opacity="0.36"/>
+      <stop offset="0.42" stop-color="#BDDDE9" stop-opacity="0.145"/>
+      <stop offset="0.76" stop-color="#8FA9BC" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#819AAE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M96 505 C99 400 187 317 295 317 H730 C813 317 875 363 910 426 C795 400 713 410 567 456 C344 525 242 544 96 521 Z" fill="url(#g)"/>
+</svg>

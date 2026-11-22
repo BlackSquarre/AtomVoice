@@ -1,6 +1,7 @@
 APP_NAME    = AtomVoice
 SRC_DIR     = Sources/AtomVoice
 VERSION     = 0.12.1
+MINIMUM_MACOS = 14.0
 BUILD_DIR   = .build/release
 RELEASE_BUILD_ROOT = .build/release-artifacts
 DIST_DIR    = dist
@@ -162,12 +163,12 @@ package-debug-universal:
 
 # ── 通用 bundle 函数：$(1)=二进制路径, $(2)=.app目标路径 ─────────────
 define bundle_app
-	sh Scripts/check_build_sdk.sh "$(1)"
+	sh Scripts/check_build_sdk.sh "$(1)" "$(MINIMUM_MACOS)"
 	rm -rf "$(2)"
 	mkdir -p "$(2)/Contents/MacOS" "$(2)/Contents/Resources"
 	cp "$(1)" "$(2)/Contents/MacOS/$(APP_NAME)"
 	cp $(SRC_DIR)/Info.plist "$(2)/Contents/Info.plist"
-	cp $(SRC_DIR)/AppIcon.icns "$(2)/Contents/Resources/AppIcon.icns"
+	sh Scripts/compile_app_icon.sh "$(2)" "$(MINIMUM_MACOS)"
 	cp -R Resources/*.lproj "$(2)/Contents/Resources/"
 	cp -R Resources/Icons "$(2)/Contents/Resources/"
 	find "$(2)/Contents/Resources" -name "*.strings" | while read f; do printf '\xef\xbb\xbf' > "$$f.tmp" && cat "$$f" >> "$$f.tmp" && mv "$$f.tmp" "$$f"; done

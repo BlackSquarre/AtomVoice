@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Polished silver</title>
+  <defs>
+    <linearGradient id="g" x1="84" y1="346" x2="954" y2="677" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#727E89"/>
+      <stop offset=".10" stop-color="#E2ECF2"/>
+      <stop offset=".23" stop-color="#FAFCFE"/>
+      <stop offset=".33" stop-color="#B7C1CC"/>
+      <stop offset=".49" stop-color="#FAFCFC"/>
+      <stop offset=".62" stop-color="#8794A1"/>
+      <stop offset=".82" stop-color="#E7EFF2"/>
+      <stop offset="1" stop-color="#8996A2"/>
+    </linearGradient>
+  </defs>
+  <rect x="73" y="299" width="878" height="428" rx="214" fill="url(#g)"/>
+</svg>

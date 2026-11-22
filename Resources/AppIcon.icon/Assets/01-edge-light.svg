@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Chassis · refracted edge</title>
+  <defs>
+    <radialGradient id="pool" cx=".80" cy=".88" r=".81">
+      <stop offset="0" stop-color="#DEF7FF" stop-opacity=".68"/>
+      <stop offset=".40" stop-color="#B3E0F3" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#88BDDC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="left" x1="0" y1="0" x2=".8" y2=".4">
+      <stop offset="0" stop-color="#DFF5FF" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#CDEBFC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1=".6" x2="1" y2=".35">
+      <stop offset="0" stop-color="#D1F0FF" stop-opacity=".30"/>
+      <stop offset=".19" stop-color="#6E99B6" stop-opacity="0"/>
+      <stop offset=".67" stop-color="#A4D7EB" stop-opacity=".12"/>
+      <stop offset=".87" stop-color="#E9FBFF" stop-opacity=".70"/>
+      <stop offset="1" stop-color="#7CA2B8" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <path d="M-4 570 C0 742 15 820 57 899 C111 999 231 1011 390 1011 H647 C832 1009 940 979 983 867 C1003 808 1011 702 1012 615 L1032 571 V1032 H-4 Z" fill="url(#pool)"/>
+  <path d="M-2 515 V226 C-2 85 70 11 233 -2 H376 C167 5 77 36 38 117 C11 175 10 263 8 342 Z" fill="url(#left)"/>
+  <path d="M16 753 C22 913 75 995 233 1007 C308 1013 353 1013 425 1014 H664 C839 1016 933 985 978 888 C995 850 1004 810 1009 759 C992 931 945 995 801 1013 C752 1019 686 1020 620 1020 H349 C186 1020 87 1005 45 922 C24 878 20 822 16 753 Z" fill="url(#wall)"/>
+</svg>

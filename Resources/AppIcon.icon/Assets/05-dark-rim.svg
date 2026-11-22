@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Smoked silver</title>
+  <defs>
+    <linearGradient id="g" x1="84" y1="346" x2="954" y2="677" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#414E5C"/>
+      <stop offset=".10" stop-color="#BDC9D1"/>
+      <stop offset=".23" stop-color="#9AA8B6"/>
+      <stop offset=".33" stop-color="#4E606F"/>
+      <stop offset=".49" stop-color="#83929B"/>
+      <stop offset=".62" stop-color="#42505E"/>
+      <stop offset=".82" stop-color="#A2AFB8"/>
+      <stop offset="1" stop-color="#445360"/>
+    </linearGradient>
+  </defs>
+  <rect x="73" y="299" width="878" height="428" rx="214" fill="url(#g)"/>
+</svg>
